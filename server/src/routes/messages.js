@@ -1,0 +1,1 @@
+const express=require('express');const router=express.Router();const auth=require('../middleware/auth');const Message=require('../models/Message');router.post('/',auth,async(req,res)=>{const msg=new Message({sender:req.user._id,...req.body});await msg.save();res.json(msg);});module.exports=router;

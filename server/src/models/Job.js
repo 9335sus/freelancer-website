@@ -1,0 +1,1 @@
+const mongoose=require('mongoose');const schema=new mongoose.Schema({title:String,description:String,budget:Number,postedBy:{type:mongoose.Schema.Types.ObjectId,ref:'User'},status:{type:String,enum:['open','in-progress','completed'],default:'open'}});module.exports=mongoose.model('Job',schema);

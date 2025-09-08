@@ -1,0 +1,1 @@
+const mongoose=require('mongoose');const schema=new mongoose.Schema({jobId:{type:mongoose.Schema.Types.ObjectId,ref:'Job'},freelancerId:{type:mongoose.Schema.Types.ObjectId,ref:'User'},bidAmount:Number,proposal:String,status:{type:String,enum:['pending','accepted','rejected'],default:'pending'}});module.exports=mongoose.model('Bid',schema);
